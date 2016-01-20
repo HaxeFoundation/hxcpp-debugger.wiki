@@ -4,7 +4,7 @@ Basic approach
 2. Set it as haxelib, e.g. `haxelib dev debugger <path to checkout dir>`.
 3. Initialize the debugger in your `main` method: `new debugger.Local(true);`
 4. Compile your application with `-debug` and `-D HXCPP_DEBUGGER`.
-5. Run your application an debug.
+5. Run your application and debug.
 
 Compilation Example
 ----
