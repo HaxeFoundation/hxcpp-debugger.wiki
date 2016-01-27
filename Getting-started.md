@@ -1,7 +1,7 @@
 Basic approach
 ----
 1. Check out this repository.
-2. Set it as haxelib, e.g. `haxelib dev debugger <path to checkout dir>`.
+2. Set it as haxelib, e.g. `haxelib dev hxcpp-debugger <path to checkout dir>`.
 3. Initialize the debugger in your `main` method: `new debugger.Local(true);`
 4. Compile your application with `-debug` and `-D HXCPP_DEBUGGER`.
 5. Run your application and debug.
@@ -24,9 +24,9 @@ class Main {
 }
 ```
 
-Assuming this is saved as `Main.hx`, the compilation command is: `haxe -main Main -D HXCPP_DEBUGGER -lib debugger -debug -cpp cpp`.
+Assuming this is saved as `Main.hx`, the compilation command is: `haxe -main Main -D HXCPP_DEBUGGER -lib hxcpp-debugger -debug -cpp bin`.
 
-After this we can `cd cpp` and execute the executable there. It should greet us like this:
+After this we can `cd bin` and execute the executable there. It should greet us like this:
 
 ```
 -=- hxcpp built-in debugger in command line mode -=-
